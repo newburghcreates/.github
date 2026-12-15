@@ -14,16 +14,18 @@ Newburgh Creates is a 501(c)(3) nonprofit in Newburgh, NY. Programs run out of o
 
 We also run summer camps, homeschool programs, and birthday parties. Our programs are taught by qualified educators, and scholarships are available for all of them. No experience needed.
 
-## On GitHub
+## Newburgh Creates On GitHub
 
-This is where we keep the code behind our studio: our websites, our robotics teams' programs, and student projects.
+This is a place to store community and student projects: student websites, robotics code, python programs, etc.
 
 ## Find Us
 
 - Programs and enrollment: [newburghcreates.com](https://newburghcreates.com)
 - Community projects and our FIRST teams: [newburghcreatescommunity.com](https://newburghcreatescommunity.com)
+- [Instagram](https://www.instagram.com/newburghcreates/)
+- [Facebook](https://www.facebook.com/newburghcreates)
 - [LinkedIn](https://www.linkedin.com/company/newburgh-creates)
 - 113 Liberty Street, Newburgh, NY 12550
 - 845-244-6559 · info@newburghcreates.com
 
-We're supported by community partners and funders who believe every kid in the Hudson Valley deserves a place to make things.
+We're supported by [community partners and funders](https://newburghcreates.com/foundation) who believe every kid in the Hudson Valley deserves a place to make things. You can help too: [donate to Newburgh Creates](https://newburghcreates.com/donate).
